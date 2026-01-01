@@ -1,0 +1,5 @@
+Flask==3.0.0
+flask-cors==4.0.0
+SpeechRecognition==3.10.0
+pydub==0.25.1
+PyAudio==0.2.14

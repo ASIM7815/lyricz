@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lyricz - Vibe with your music ✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Upload Section -->
+        <section id="upload-section" class="section active">
+            <div class="upload-box">
+                <h1 class="logo">Lyricz ✨</h1>
+                <p class="tagline">extract & vibe with your lyrics</p>
+                <div class="upload-area" id="upload-area">
+                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/>
+                    </svg>
+                    <p>Drop your audio file here or click to browse</p>
+                    <span class="file-types">MP3, WAV, M4A</span>
+                    <input type="file" id="audio-file" accept="audio/*" hidden>
+                </div>
+                <button id="extract-btn" class="btn-primary" disabled>Extract Lyrics 🎵</button>
+                <div id="loading" class="loading hidden">
+                    <div class="spinner"></div>
+                    <p>Extracting lyrics...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Editor Section -->
+        <section id="editor-section" class="section">
+            <div class="editor-box">
+                <h2>Edit Your Lyrics ✏️</h2>
+                <div class="editor-controls">
+                    <button id="back-to-upload" class="btn-secondary">← Back</button>
+                    <button id="show-lyrics" class="btn-primary">Show Lyrics 🎤</button>
+                </div>
+                <textarea id="lyrics-editor" placeholder="Your extracted lyrics will appear here..."></textarea>
+                <div class="timing-info">
+                    <p>💡 Tip: Add timestamps like [00:15] for synced lyrics</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lyric Display Section -->
+        <section id="lyric-section" class="section">
+            <div class="lyric-display">
+                <button id="back-to-editor" class="btn-back">← Edit</button>
+                <div class="audio-player">
+                    <audio id="audio-player" controls></audio>
+                </div>
+                <div id="visualizer" class="visualizer"></div>
+                <div class="lyric-container">
+                    <div id="lyric-text" class="lyric-text"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
